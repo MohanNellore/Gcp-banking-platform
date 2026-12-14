@@ -1,0 +1,4 @@
+project_id: personalproject051026
+bronze_dataset: banking_bronze
+silver_dataset: banking_silver
+gold_dataset: banking_gold
