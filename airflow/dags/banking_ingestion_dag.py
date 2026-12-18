@@ -50,16 +50,14 @@ with DAG(
         runner=BeamRunnerType.DataflowRunner,
         py_file=GCS_PYTHON_SCRIPT,
         py_interpreter="python3",
-        py_system_site_packages=False,
+        py_system_site_packages=True,
         py_options=[],
         pipeline_options={},
         py_requirements=[
-            "apache-beam[gcp]",
             "cloud-sql-python-connector[pymysql]",
-            "sqlalchemy",
-            "SQLAlchemy",
             "pymysql",
-            "pyarrow"
+            "sqlalchemy",
+            "pyarrow",
         ],
         dataflow_config={
             "location": REGION,
