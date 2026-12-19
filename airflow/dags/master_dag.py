@@ -16,8 +16,8 @@ DEFAULT_ARGS = {
 with DAG(
     dag_id="banking_master_dag",
     description="Master DAG orchestrating Banking Data Platform",
-    start_date=datetime(2026, 12, 14, tz="UTC"),
-    schedule="@once",
+    start_date=datetime(2026, 12, 19, tz="UTC"),
+    schedule="@daily",
     catchup=False,
     max_active_runs=1,
     default_args=DEFAULT_ARGS,
