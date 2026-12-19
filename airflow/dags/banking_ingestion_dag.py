@@ -54,10 +54,12 @@ with DAG(
         py_options=[],
         pipeline_options={},
         py_requirements=[
+            "apache-beam[gcp]",
             "cloud-sql-python-connector[pymysql]",
-            "pymysql",
             "sqlalchemy",
-            "pyarrow",
+            "SQLAlchemy",
+            "pymysql",
+            "pyarrow"
         ],
         dataflow_config={
             "location": REGION,
